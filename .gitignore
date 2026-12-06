@@ -1,0 +1,6 @@
+# training outputs (models, logs, per-run predictions); results/ keeps the summaries
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
